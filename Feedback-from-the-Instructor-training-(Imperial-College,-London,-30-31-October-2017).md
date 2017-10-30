@@ -89,5 +89,6 @@ Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill
 - It was easier to have discussion in the first room
 - Room was less than ideal for group work
 
+### Other
 - No complains [Actual yellow note]
 
