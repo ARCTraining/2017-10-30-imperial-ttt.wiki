@@ -2,6 +2,23 @@
 Instructor: Karin Lagesen
 
 ## Pink notes:
+- It's very useful to learn about concepts in the science of learning. This is something I've never been taught about.
+- I really like the faded example idea and will try to incorporate it in my own teaching
+- Is backed by research and includes citations 
+- Good mix of theory and practice
+- Liked the concept map exercise
+- Many new and useful concepts
+- Good use of relevant active exercises
+- Very clear about students' difficulties and learning process
+- The memory exercise was insightful and fun. Pace good. Dismissive language interesting.
+- The questions really make me think - engaging
+- Well organised and easy to follow
+- Good amount of detail
+- Very interactive, good examples
+- Very positive environment
+- Well paced for me
+- Insightful
+- Good pace
 
 ## Yellow notes:
 
@@ -21,6 +38,7 @@ Instructor: Karin Lagesen
 - A little long workshop for 2 days. Can we cut by 30 minutes? Lunch could be 15 minutes shorter.
 - Lunch break too short
 - Slightly longer breaks [apparently as a wish]
+- Breaks! [pink note, but apparently meant to be on a yellow one]
 
 ### Venue
 - The ambient noise in the room distracting
