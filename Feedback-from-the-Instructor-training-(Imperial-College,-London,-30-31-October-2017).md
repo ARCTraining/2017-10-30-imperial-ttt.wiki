@@ -51,6 +51,43 @@ Instructor: Karin Lagesen
 Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill: The Importance of Practice" episode only)
 
 ## Pink notes:
+- Really glad I attended, every teacher should!
+- Very good about practical and theoretical aspects of teaching
+- The recorded teaching experience was fun and informative
+- Exciting to teach in front of camera. Exciting idea to obtain feedback from people
+- Afternoon sections were more pragmatic and shell-oriented than this morning
+- Brilliant balance of talking and exercises
+- Pace was good and explanation clear
+- It had been clear; pointed to the important facts. Good ratio of exercises and theory
+- Very useful exercises especially the live coding and then getting feedback from the group
+- Many examples; labs of interaction; giving confidence by working a example in small groups and exchange experiences
+- Small group format a good way to practice and getting feedback
+- Practice and feedback was useful (even if scary...)
+- Practice and feedback
+- Teaching practice was very interesting
+- 'A+' [perhaps about the book?]
 
 ## Yellow notes:
+
+### Content and pace
+- Not so clear about what kind of material has been created by Software Carpentry and how it is organised
+- I think the last exercise today - teaching practice - would have been improved if more time allocated + if can use live coding
+- The training theory (approaches) was a bit rushed through, could have dome with 5 min more time
+- The live recording sessions discussions could have a troubleshoot session. Like give common problem A, what to do about it?
+- Would have liked to have more time for the recording activity to prepare (was a bit rushed)
+- It's very difficult to feel adequately <unclear> to talk (and get videoed) about <unclear> material from a middle episode and have a good <unclear> thread
+- Feels like we barely started the topic; we need more time for this
+- Not very confident that I know what a mental model is
+- Nit enough time to do the exercises. I always felt pressured which doesn't help to do quality work.
+- Time allotted for exercise didn't seem appropriate. Too much for some. Not enough for some [For some people or for some exercises???]
+- Lack of time for few of the exercises
+
+### Schedule
+- Too long. Maybe lunch break could be cut down by 15 minutes. Maybe have each of the two tea breaks cut down by 5 minutes each.
+
+### Venue
+- It was easier to have discussion in the first room
+- Room was less than ideal for group work
+
+- No complains [Actual yellow note]
 
