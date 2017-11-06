@@ -1,4 +1,4 @@
-# Morning Session
+# Morning Session October 30th
 Instructor: Karin Lagesen
 
 ## Pink notes:
@@ -47,7 +47,7 @@ Instructor: Karin Lagesen
 
 ***
 
-# Afternoon session
+# Afternoon session October 30th
 Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill: The Importance of Practice" episode only)
 
 ## Pink notes:
@@ -92,3 +92,28 @@ Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill
 ### Other
 - No complains [Actual yellow note]
 
+
+***
+
+# Morning Session October 31st
+Instructors: Martin Callaghan, Alexander Konovalov (for "Live coding" episode only)
+
+## Green notes:
+- Watching videos of good and bad examples is useful to identify examples of good and bad practice
+- (off-script) "Tips & tricks" on live coding strategies much appreciated
+- The topics covered by the course are very useful; good set of exercises
+- Feels more interactive than yesterday and has a good pace
+- Very interactive session; a lot of practice; good explanations
+- Liked the possibility to practice the live coding
+- Doing the same small teaching section again and again is a really good idea
+- I understood the value of repetition/feedback and I have enjoyed it!
+- The short demo sessions with <unclear> on the table is very useful. The comments received were very useful. 
+- The chance to practice giving and receiving feedback
+- Good to get chance to practice and get feedback
+- Excellent approach to practice: DO -> FEEDBACK -> DO
+- Practice and feedback was great!
+- Enjoyed practical exercises
+- I liked the practice
+- Thanks for listening to yesterday's feedback on shorter lunch break. Much helpful; The iterative feedback/lilv-coding sessions were immensely helpful.
+
+## Pink notes:
