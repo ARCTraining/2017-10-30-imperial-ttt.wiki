@@ -117,3 +117,18 @@ Instructors: Martin Callaghan, Alexander Konovalov (for "Live coding" episode on
 - Thanks for listening to yesterday's feedback on shorter lunch break. Much helpful; The iterative feedback/lilv-coding sessions were immensely helpful.
 
 ## Pink notes:
+- Listening to all the factors that affect live coding session, I am now worried about what happens on each learners system??!!
+- A bit repetitive (e.g. with instructions for exercises) which then makes it a bit confusing in fact.
+- Maybe allow to change the topic from each round so it does not get repetitive
+- I'm still a little fuzzy about <unclear> preparation. I'd have appreciated some discussion about it.
+- Still too top-down with pressure to do exercises in short time instead of discussing ideas.
+- We need proper breaks
+- Not enough practice
+- Live coding practice needs more time
+- More time should be given for exercises
+- Hard to explain some topics in 3 min, and frustrating to stop half way. But OK., hard to do it any other way.
+- Synchronisation of sessions was not ideal; sometimes confusing what to do and/or who to talk to
+- Lack of time to set up the ideas on mind, before start working with them
+- It felt a bit rushed, I wish we had  more time for examples
+- Found it a bit challenging to juggle Etherpad, slides + course material
+- Not much improvement needed; can't think of anything wrong/improvement
