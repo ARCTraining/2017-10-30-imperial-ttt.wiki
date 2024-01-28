@@ -48,7 +48,7 @@ Instructor: Karin Lagesen
 ***
 
 # Afternoon session October 30th
-Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill: The Importance of Practice" episode only)
+Instructors: Martin Callaghan, Olexandr Konovalov (for "Building Teaching Skill: The Importance of Practice" episode only)
 
 ## Pink notes:
 - Really glad I attended, every teacher should!
@@ -96,7 +96,7 @@ Instructors: Martin Callaghan, Alexander Konovalov (for "Building Teaching Skill
 ***
 
 # Morning Session October 31st
-Instructors: Martin Callaghan, Alexander Konovalov (for "Live coding" episode only)
+Instructors: Martin Callaghan, Olexandr Konovalov (for "Live coding" episode only)
 
 ## Green notes:
 - Watching videos of good and bad examples is useful to identify examples of good and bad practice
